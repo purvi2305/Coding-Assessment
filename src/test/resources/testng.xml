@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Flipkart Automation Suite" verbose="1">
+    <test name="Flipkart Core Test Cases">
+        <classes>
+            <class name="com.flipkart.tests.HomePageTests"/>
+            <class name="com.flipkart.tests.SearchTests"/>
+            <class name="com.flipkart.tests.ProductTests"/>
+            <class name="com.flipkart.tests.CartTests"/>
+        </classes>
+    </test>
+</suite>
